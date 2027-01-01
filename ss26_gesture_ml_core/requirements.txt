@@ -1,0 +1,11 @@
+# Team 47 - ss26_gesture_ml_core dependencies
+# Install from this repo's root:
+#   python -m pip install -r requirements.txt
+#
+# These are also listed in setup.py's install_requires, so a normal
+# `pip install .` or `pip install git+https://...` already pulls them in -
+# this file is mainly here for M4 (every repo needs one) and quick local dev setup.
+
+numpy
+matplotlib
+seaborn

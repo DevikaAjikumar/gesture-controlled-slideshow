@@ -1,0 +1,22 @@
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore packaging build artifacts
+build/
+*.egg-info/
+
+# Ignore the virtual environment (if you created one inside the folder)
+.venv/
+venv/
+
+# IDE / notebook checkpoint folders
+.idea/
+.vs/
+.ipynb_checkpoints/
+
+# Ignore local example-script output (regenerate with Examples/test_framework.py)
+confusion_matrix.png
+single_model_metrics.png
+model_comparison.png
+demo_model_run.npz

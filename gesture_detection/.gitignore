@@ -1,0 +1,16 @@
+# Ignore videos
+*.mp4
+demo_data/*.mp4
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore the virtual environment (if you created one inside the folder)
+.venv/
+venv/
+
+# IDE / notebook checkpoint folders
+.idea/
+.vs/
+.ipynb_checkpoints/

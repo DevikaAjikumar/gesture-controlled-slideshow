@@ -1,0 +1,20 @@
+Begin Time - msec	End Time - msec	Gestures
+0	190	idle
+220	1520	swipe_left
+1550	2570	idle
+2610	3710	swipe_left
+3740	4670	idle
+4700	5850	swipe_left
+5870	6710	idle
+6740	7810	swipe_left
+7850	8650	idle
+8670	9890	swipe_left
+9910	10770	idle
+10790	11810	swipe_left
+11850	12640	idle
+12690	13930	swipe_left
+13960	14760	idle
+14800	15930	swipe_left
+15950	16690	idle
+16710	17720	swipe_left
+17740	18780	idle

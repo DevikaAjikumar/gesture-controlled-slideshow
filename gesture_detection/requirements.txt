@@ -1,0 +1,18 @@
+# gesture_detection dependencies
+# Install from this folder (gesture_detection):
+#   python -m pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+PyYAML
+mediapipe==0.10.14
+opencv-python
+requests
+fastapi
+# the "standard" extra is required: plain uvicorn has no WebSocket support,
+# which the slideshow's live connection needs
+uvicorn[standard]
+
+# NumPy neural network framework, installed from the sibling folder in this repository
+../ss26_gesture_ml_core

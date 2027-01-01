@@ -1,0 +1,13 @@
+Begin Time - msec	End Time - msec	default	Gestures
+10	1230		idle
+1270	3570		rotate
+3590	4140		idle
+4160	5390		rotate
+5430	5880		idle
+5910	7200		rotate
+7230	8970		rotate
+9000	9180		idle
+9220	10860		rotate
+10910	11420		idle
+11460	12790		rotate
+12830	13160		idle

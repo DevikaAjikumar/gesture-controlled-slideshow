@@ -1,0 +1,22 @@
+Begin Time - msec	End Time - msec	default	Gestures
+0	260		idle
+270	2390		swipe_right
+2420	3210		idle
+3230	4600		swipe_right
+4630	5390		idle
+5420	6580		swipe_right
+6600	7410		idle
+7440	8660		swipe_right
+8700	9490		idle
+9520	10760		swipe_right
+10790	11390		idle
+11420	12720		swipe_right
+12760	13420		idle
+13470	14630		swipe_right
+14650	15230		idle
+15270	16600		swipe_right
+16630	17260		idle
+17290	18460		swipe_right
+18520	19090		idle
+19130	20550		swipe_right
+20620	21133		idle
